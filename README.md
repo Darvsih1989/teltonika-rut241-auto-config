@@ -46,7 +46,27 @@ Uses SSH commands and file transfers
 
 📁 Project Structure
 
-teltonika-rut241-auto-config/ │ ├── scripts/ # Original Python scripts │ ├── A.py │ ├── B.py │ └── C.py │ ├── exe/ # PyInstaller output executables │ ├── A.exe │ ├── B.exe │ └── C.exe │ ├── run_all.bat # Executes all EXEs sequentially │ └── README.md # Project documentation 
+teltonika-rut241-auto-config/ 
+│
+├── scripts/ # Original Python scripts
+│
+├── A.py
+│
+├── B.py
+│
+└── C.py
+│
+├── exe/ # PyInstaller output executables
+│
+├── A.exe
+│
+├── B.exe
+│
+└── C.exe
+│
+├── run_all.bat # Executes all EXEs sequentially
+│
+└── README.md # Project documentation 
 
 🏗️ Building EXE Files (PyInstaller)
 
