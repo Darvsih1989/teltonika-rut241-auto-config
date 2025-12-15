@@ -99,7 +99,7 @@ def main():
             print(f"Sleeping... {5 - i} minute(s) remaining.")
             time.sleep(60)  # Sleep for 1 minute
 
-        new_password = "Z@ft@Rr0621"  # Replace with the new password
+        new_password = "Z123456"  # Replace with the new password
         change_password(USERNAME, password, new_password)  # Re-authenticate to change the password
 
 if __name__ == "__main__":
